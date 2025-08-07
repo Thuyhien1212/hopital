@@ -1,0 +1,1 @@
+Xin chao, toi ten là vo thuy hien. Nam nay toi 19 tuoi va toi den tu Da Nang, hien tai toi dang la sinh vien nam 2 cua to chuc PNV. 
